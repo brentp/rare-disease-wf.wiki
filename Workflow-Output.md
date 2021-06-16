@@ -14,3 +14,5 @@ By default, all variants that meet the requested inheritance modes are reported.
 It is best to start with *impactful* and (then) *genic* variants which will give fewer candidate variants in coding regions.
 To do this, limit the rows in `results/$cohort.slivar.candidates.tsv` to those with `impactful` in the `impactful` column or `genic` in the `genic` column.
 
+## Viewing the igv.js/jigv plots
+For each family, for each inheritance mode, an html file is created that contains all the alignment and variant data needed for igv.js to render. These plots are linked in the final column of `$results/$cohort.slivar.candidates.tsv` once these are on your local machine, you can edit that column so that it points, for example to `file:///home/brentp/Desktop/rare-disease-analysis/jigv_links/$html` by default it will contain the relative link `jigv_links/$html` which can be pasted into the browser. If anyone knows how to make this experience better (using only the spreadsheet/tsv), please open an issue.
