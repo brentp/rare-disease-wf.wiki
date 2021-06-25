@@ -4,9 +4,10 @@ The workflow will output all results to `results-rare-disease` by default or to 
 
 The final output is in `$results/$cohort.slivar.candidates.tsv`.
 + This file can be opened in excel or other spreadsheet application or used as text.
-+ The final column in this sheet is `jigv_links` which contains a relative link to the trio so that it's quick to view the alignments and region for candidate variants. These links are to the files in `$results/jigv_links/*.html`
++ `$results/$cohort.jigv.html` contains the tsv in an html table. It is filterable and sortable and when a row is clicked,
+   the alignments for each sample in the family for that variant will be loaded.
 
-In short, copy `$results/$cohort.slivar.candidates.tsv` and `$results/jigv_links` wherever needed to further analyze the data.
+In short, copy `$results/$cohort.slivar.candidates.tsv`, `$results/$cohort.jigv.html` and `$results/jigv_plots` wherever needed to further analyze the data.
 
 ## Filtering the output
 
